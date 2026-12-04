@@ -6,19 +6,7 @@ La app abre el mapa en Bagua y, si la persona lo permite, pide la ubicación mie
 
 ## Comprobaciones y evidencias
 
-Estas son las pruebas que quedaron en la carpeta pública [`evidencias-publicas/`](evidencias-publicas/), relacionadas con lo que indicó el docente:
-
-| Evidencia solicitada | Archivo subido | Qué muestra |
-|---|---|---|
-| Captura de la app en Bagua con tres pines | [2-Visualizacion ubicación.jpeg](evidencias-publicas/2-Visualizacion%20ubicaci%C3%B3n.jpeg) y [10-Permiso denegado3.jpeg](evidencias-publicas/10-Permiso%20denegado3.jpeg) | El mapa de Bagua y varios pines ficticios de hospedaje. En las copias públicas se ocultó el punto GPS personal. |
-| Captura de una ficha abierta | [7-Hospedajes.jpeg](evidencias-publicas/7-Hospedajes.jpeg) | Una ficha de hospedaje de ejemplo abierta sobre el mapa. |
-| Texto pegado desde el portapapeles | **Pendiente de subir.** | La función de copiar está en la app, pero entre las capturas públicas todavía no hay una donde se vea el texto pegado en otra aplicación o campo. |
-| Observación de cómo cambió la coordenada al desplazarse | [3-Coordenadas.jpeg](evidencias-publicas/3-Coordenadas.jpeg); clip local no publicado | La captura muestra que el mapa se movió manualmente y el GPS seguía activo, pero no permite leer la variación numérica: las coordenadas se ocultaron en la copia pública. El clip local `Evidencias/6-Seguimiento.mp4` no se publicó porque no está sanitizado y puede revelar el recorrido. |
-| Error que costó más resolver | [3-Coordenadas.jpeg](evidencias-publicas/3-Coordenadas.jpeg) | El reto fue dejar que el GPS actualizara el marcador sin que la cámara interrumpiera la exploración. La captura muestra el mapa movido manualmente y el GPS todavía activo. |
-
-También se subieron [4-Busqueda valida.jpeg](evidencias-publicas/4-Busqueda%20valida.jpeg) para la búsqueda válida, [5-Rango invalido.jpeg](evidencias-publicas/5-Rango%20invalido.jpeg) para el rechazo de `95, -78`, y capturas del permiso y del mapa sin una lectura de ubicación disponible.
-
-Las imágenes públicas ocultan el punto azul y las coordenadas GPS personales. Las capturas originales siguen en la carpeta local `Evidencias/`. Si el docente necesita ver la prueba del portapapeles o el cambio exacto de coordenadas, conviene entregarlos por el medio privado del curso o preparar copias que no revelen la ubicación personal.
+En `evidencias-publicas/` subí capturas del mapa de Bagua con pines (2 y 10), una ficha abierta (7), una búsqueda válida (4), el error de rango (5) y el mapa movido mientras el GPS seguía activo (3). El punto azul y las coordenadas personales están ocultos. Falta la captura con el texto pegado desde el portapapeles; el video de seguimiento quedó en la carpeta local.
 ## Respuestas a las preguntas de cierre
 
 ### ¿Por qué un mapa puede mostrarse sin permiso y tu posición no?
