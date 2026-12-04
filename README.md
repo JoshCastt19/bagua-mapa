@@ -6,13 +6,19 @@ La app abre el mapa en Bagua y, si la persona lo permite, pide la ubicación mie
 
 ## Comprobaciones y evidencias
 
-1. En Expo Go, captura el mapa centrado en tu ubicación y el estado de permiso concedido.
-2. Captura las coordenadas visibles y una confirmación del botón **Copiar coordenadas**.
-3. Busca `-5.6390, -78.5320`; captura el marcador morado y el azul por separado. Mueve el mapa y usa **Seguir mi ubicación**.
-4. Busca una dirección completa de Bagua y captura el resultado. Luego busca `95, -78` y captura el aviso de coordenadas fuera de rango.
-5. Toca cada pin naranja y captura nombre, dirección y descripción. Incluye el cuarto hospedaje del JSON.
-6. Repite la apertura denegando el permiso y confirma que el mapa base sigue utilizable.
+Estas son las pruebas que quedaron en la carpeta pública [`evidencias-publicas/`](evidencias-publicas/), relacionadas con lo que indicó el docente:
 
+| Evidencia solicitada | Archivo subido | Qué muestra |
+|---|---|---|
+| Captura de la app en Bagua con tres pines | [2-Visualizacion ubicación.jpeg](evidencias-publicas/2-Visualizacion%20ubicaci%C3%B3n.jpeg) y [10-Permiso denegado3.jpeg](evidencias-publicas/10-Permiso%20denegado3.jpeg) | El mapa de Bagua y varios pines ficticios de hospedaje. En las copias públicas se ocultó el punto GPS personal. |
+| Captura de una ficha abierta | [7-Hospedajes.jpeg](evidencias-publicas/7-Hospedajes.jpeg) | Una ficha de hospedaje de ejemplo abierta sobre el mapa. |
+| Texto pegado desde el portapapeles | **Pendiente de subir.** | La función de copiar está en la app, pero entre las capturas públicas todavía no hay una donde se vea el texto pegado en otra aplicación o campo. |
+| Observación de cómo cambió la coordenada al desplazarse | [3-Coordenadas.jpeg](evidencias-publicas/3-Coordenadas.jpeg) | Se ve el aviso de que el mapa se movió manualmente mientras el GPS seguía activo. El video local `Evidencias/6-Seguimiento.mp4` contiene la prueba del seguimiento, pero no se publicó porque muestra el movimiento de una ubicación precisa. |
+| Error que costó más resolver | [3-Coordenadas.jpeg](evidencias-publicas/3-Coordenadas.jpeg) | El reto fue dejar que el GPS actualizara el marcador sin que la cámara interrumpiera la exploración. La captura muestra el mapa movido manualmente y el GPS todavía activo. |
+
+También se subieron [4-Busqueda valida.jpeg](evidencias-publicas/4-Busqueda%20valida.jpeg) para la búsqueda válida, [5-Rango invalido.jpeg](evidencias-publicas/5-Rango%20invalido.jpeg) para el rechazo de `95, -78`, y capturas del permiso y del mapa sin una lectura de ubicación disponible.
+
+Las imágenes públicas ocultan el punto azul y las coordenadas GPS personales. Las capturas originales siguen en la carpeta local `Evidencias/`. Si el docente necesita ver la prueba del portapapeles o el cambio exacto de coordenadas, conviene entregarlos por el medio privado del curso o preparar copias que no revelen la ubicación personal.
 ## Respuestas a las preguntas de cierre
 
 ### ¿Por qué un mapa puede mostrarse sin permiso y tu posición no?
