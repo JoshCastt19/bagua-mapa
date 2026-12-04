@@ -4,7 +4,7 @@
 
 La app abre el mapa en Bagua y, si la persona lo permite, pide la ubicación mientras está en primer plano. El punto azul representa el teléfono; los puntos de hospedaje son ejemplos ficticios que se cargan del archivo JSON. Se puede copiar la lectura de latitud y longitud, buscar una dirección o escribir coordenadas y tocar un pin para consultar su ficha.
 
-## Comprobaciones y evidencias
+## Evidencias
 
 En `evidencias-publicas/` subí capturas del mapa de Bagua con pines (2 y 10), una ficha abierta (7), la búsqueda válida y el error de rango (4 y 5), el mapa movido con el GPS activo (3) y la prueba del portapapeles: confirmación de copia y texto pegado (11–13). Las coordenadas personales y los datos del contacto están ocultos por privacidad; el video de seguimiento quedó en la carpeta local.
 ## Respuestas a las preguntas de cierre
